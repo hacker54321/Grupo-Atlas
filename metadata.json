@@ -1,0 +1,6 @@
+{
+  "name": "Grupo Atlas",
+  "description": "Sitio web premium de Grupo Atlas - Soluciones integrales en materiales de construcción e infraestructura en México.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
